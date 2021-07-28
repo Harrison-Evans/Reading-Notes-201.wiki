@@ -1,0 +1,3 @@
+hard skills vs soft skills. that was a new one for me. Once I heard/read about it however, became similar to some of the jobs i have done. just in a different light as a cook, manager.
+
+Due to the fact that most graduates have to do some form of front desk work it's important to know these skills. This will help us for when we do git this role to make haste in it. get it done fast, and have time to learn more or show that you can do more.
