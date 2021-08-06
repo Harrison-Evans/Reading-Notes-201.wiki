@@ -13,7 +13,7 @@ Policy: Answers the “why” provides broad overarching guidance
 SOP: Answers “What, when, and why.” What needs to be done, when does it need to be done, and why is it being done. There may be multiple SOPs that support a specific policy.
 Work Instructions: Answers “How.” A work instruction (WI) provides the step-by-step directions for accomplishing a particular task. There may be multiple sets of work instructions that support a specific SOP.
 Why are SOPs so important? 
-	SOPs are a primary way to implement or enforce a policy. Policies are intended to steer an organization to achieve the mission, vision, and goals of an organization, but without SOPs, are not actionable. SOPs also encourage consistency in execution, which is critical for demonstrating compliance with or achievement of targets described in a service level agreement.
+	**SOPs are a primary way to implement or enforce a policy. Policies are intended to steer an organization to achieve the mission, vision, and goals of an organization, but without SOPs, are not actionable. SOPs also encourage consistency in execution, which is critical for demonstrating compliance with or achievement of targets described in a service level agreement.**
 
 
 “Five Guiding Principles: 
@@ -30,3 +30,8 @@ It’s about the audience. However you write your SOPs, keep in mind that you’
 Writing SOPs is often considered a mundane, tedious job, but it doesn’t have to be.  An effective SOP depends on several factors, like readability, understandability, and measurability, but it doesn’t have to be an overwhelming job.  Put together a plan and give my guiding principles a try.  If you do, I think you’ll find that writing SOPs will become a differentiator for your IT organization.
 
 good read,
+I did a good amount of taking quotes from this page, well written. For when I do need to recall on the matter I am able to get great info. 
+
+how this applies to what we are learning is that it's about implementing or enforcing a policy. SOP's are always in motion if you will and is a big deal because its ties in with achieving the goals on a service level agreement. 
+
+https://docs.google.com/document/d/1gIgEINyaHJWX2NKrqqwbQCdHjn--a1vCarBCSb8zH50/edit?usp=sharing
