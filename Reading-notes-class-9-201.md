@@ -8,7 +8,8 @@ January 11,2017
 
 “A standard operating procedure (SOP) is a procedure that is specific to your company or organization that describes the activities necessary to complete a particular task. Some would say that writing an SOP is both a science and an art form. There’s a lot of truth in that. I have to admit that I’ve seen a number of approaches for writing SOPs, some that I liked better than others. I’ve seen SOPs that to say were “minimalist” would be an overstatement. I’ve seen SOPs that could be considered novels. I’ve also seen the impact of poorly-written or non-existent SOPs.”
 
-	The SOP is one of three types of documents that should be in an SOP manual:
+the SOP is on of three types that should be in the SOP manual:
+
 Policy: Answers the “why” provides broad overarching guidance
 SOP: Answers “What, when, and why.” What needs to be done, when does it need to be done, and why is it being done. There may be multiple SOPs that support a specific policy.
 Work Instructions: Answers “How.” A work instruction (WI) provides the step-by-step directions for accomplishing a particular task. There may be multiple sets of work instructions that support a specific SOP.
