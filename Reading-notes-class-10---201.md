@@ -27,4 +27,6 @@ Parallel processing of virtual disks within VM’s. Veeam Backup Free Edition v7
 Ignoring empty blocks, detects that if empty won't back it up!
 Hardware-accelerated compression. A new default compression algorithm in v7 lets VeeamZIP take into account available CPU resources on a backup server, enabling a “smarter” compression algorithm using SSE extensions. This significantly reduces the workload on backup proxies, and, as a result, reduces server usage up to 10 times compared to the previous default compression level. Many users have already informed us about the significant VeeamZIP performance improvements they’re seeing that are due to higher CPU availability.
 
+We use VM's a-lot, having more then one way to back them up is always smart. we are curious folk, so having a safety net is always nice!
+
 https://docs.google.com/document/d/1MhGV9-WmH4a4iBdhF1UvA57HOSq0dNV4CEWrjXQmb6w/edit?usp=sharing 
