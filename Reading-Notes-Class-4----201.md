@@ -1,5 +1,12 @@
 Harrison Evans
 
+7/29/21
+
+
+
+Troubleshooting Techniques
+
+
 https://www.professormesser.com/free-a-plus-training/220-902/how-to-troubleshoot/ 
 
 
