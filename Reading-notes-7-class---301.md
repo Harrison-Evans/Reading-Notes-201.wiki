@@ -19,3 +19,4 @@ NGINX Plus and NGINX are the best-in-class web server and application delivery s
 
 * NGINX keeps evolving. For the past decade NGINX has been at the forefront of development of the modern Web, and has helped lead the way on everything from HTTP/2 to microservices support. As development and delivery of web applications continue to evolve, NGINX Plus keeps adding features to enable flawless application delivery, from support for configuration using an implementation of JavaScript customized for NGINX, to support for dynamic modules. Using NGINX Plus ensures you’ll stay at the cutting edge of web 
 
+https://docs.google.com/document/d/1vXUHFub4YpY4mOrzGdhaR0DIyLududfOn_hDK55efJg/edit?usp=sharing 
